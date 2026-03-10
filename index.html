@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aditya Swarup | Official Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0e1117;
+color:white;
+overflow-x:hidden;
+}
+
+/* PARTICLES */
+
+#particles-js{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+backdrop-filter:blur(15px);
+background:rgba(255,255,255,0.05);
+border-bottom:1px solid rgba(255,255,255,0.1);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav h2{
+font-weight:600;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+/* DARK MODE BUTTON */
+
+.toggle{
+cursor:pointer;
+padding:8px 15px;
+border-radius:20px;
+background:white;
+color:black;
+font-size:14px;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+flex-direction:column;
+padding:20px;
+}
+
+.profile-pic{
+
+width:160px;
+height:160px;
+border-radius:50%;
+border:5px solid rgba(255,255,255,0.3);
+overflow:hidden;
+margin-bottom:25px;
+backdrop-filter:blur(10px);
+}
+
+.profile-pic img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:20px;
+opacity:.8;
+}
+
+/* SECTIONS */
+
+section{
+padding:80px 10%;
+}
+
+.section-title{
+font-size:34px;
+margin-bottom:40px;
+text-align:center;
+}
+
+/* GLASS CARD */
+
+.glass{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,255,255,0.1);
+border-radius:15px;
+padding:30px;
+}
+
+/* ABOUT */
+
+.about{
+max-width:900px;
+margin:auto;
+text-align:center;
+}
+
+/* ACHIEVEMENTS */
+
+.achievements{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+padding:25px;
+border-radius:12px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(12px);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+/* BOOKS */
+
+.books{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.book{
+border-radius:15px;
+overflow:hidden;
+background:rgba(255,255,255,0.08);
+}
+
+.book img{
+width:100%;
+height:320px;
+object-fit:cover;
+}
+
+.book div{
+padding:20px;
+}
+
+/* MESSAGE */
+
+.message{
+max-width:900px;
+margin:auto;
+line-height:1.8;
+font-size:17px;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:25px;
+margin-top:40px;
+background:rgba(255,255,255,0.05);
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+font-weight:500;
+text-decoration:none;
+box-shadow:0 8px 20px rgba(0,0,0,0.3);
+
+}
+
+/* LIGHT MODE */
+
+.light{
+background:#f5f7fb;
+color:#111;
+}
+
+.light nav{
+background:white;
+}
+
+.light .glass,
+.light .card,
+.light .book{
+background:white;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<div id="particles-js"></div>
+
+<nav>
+
+<h2>Aditya Swarup</h2>
+
+<ul>
+
+<li><a href="#about">About</a></li>
+<li><a href="#achievements">Achievements</a></li>
+<li><a href="#books">Book</a></li>
+<li><a href="#message">Message</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<div class="toggle" onclick="toggleMode()">Dark/Light</div>
+
+</nav>
+
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="profile-pic">
+
+<img src="WhatsApp Image 2026-03-11 at 12.13.13 AM.jpeg">
+
+</div>
+
+<h1>Aditya Swarup</h1>
+
+<p>Author • Geopolitics Enthusiast • Speaker</p>
+
+</section>
+
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="glass about">
+
+<p>
+
+<strong>Date of Birth:</strong> 08 June 2008
+
+<br><br>
+
+I am an aspiring writer and geopolitics enthusiast with a deep interest in international affairs and diplomacy.
+
+<br><br>
+
+I am the co-author of the book <strong>Intricate Connections</strong> with Scholastic.
+
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- ACHIEVEMENTS -->
+
+<section id="achievements">
+
+<h2 class="section-title">Achievements</h2>
+
+<div class="achievements">
+
+<div class="card">RMUN 1.0 – Special Mention</div>
+
+<div class="card">KSRYS 1.0</div>
+
+<div class="card">RMUN 2.0 – Secretariat</div>
+
+<div class="card">KSRYS 2.0 – Secretariat</div>
+
+<div class="card">IDFMUN – Vice Chair</div>
+
+<div class="card">IPL MUN</div>
+
+<div class="card">Author – Intricate Connections</div>
+
+</div>
+
+</section>
+
+
+
+<!-- BOOK -->
+
+<section id="books">
+
+<h2 class="section-title">My Book</h2>
+
+<div class="books">
+
+<div class="book">
+
+<img src="WhatsApp Image 2026-03-11 at 12.42.26 AM.jpeg">
+
+<div>
+
+<h3>Intricate Connections</h3>
+
+<p>Co-written with Scholastic</p>
+
+</div>
+
+</div>
+
+<div class="book">
+
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- MESSAGE -->
+
+<section id="message">
+
+<h2 class="section-title">My Message</h2>
+
+<div class="glass message">
+
+Geopolitics and international affairs have always interested me because I've always been curious about the world and the things that shape it.
+
+<br><br>
+
+I think that talking, diplomacy, and smart leadership can help solve many of the world's problems.
+
+<br><br>
+
+Writing is my favorite way to think about things because it lets me look at facts, points of view, and arguments that help me understand problems better.
+
+<br><br>
+
+I had the honor of co-writing *Intricate Connections with Scholastic*, which made me think outside the box and work with others.
+
+<br><br>
+
+I have also taken part in a number of elocution and declamation competitions at school where I enjoy sharing my ideas and hearing other perspectives.
+
+<br><br>
+
+I want to keep learning, asking questions, and using my skills in ways that help give me space to grow and contribute meaningfully.
+
+</div>
+
+</section>
+
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+
+<h2 class="section-title">Contact</h2>
+
+<p>Email: adityaswarup70@gmail.com</p>
+
+<p>Official Website CV of Aditya Swarup</p>
+
+</section>
+
+
+
+<footer>
+
+© 2026 Aditya Swarup
+
+</footer>
+
+
+
+<a class="whatsapp" href="https://wa.me/917667349621" target="_blank">
+
+WhatsApp
+
+</a>
+
+
+
+<script>
+
+/* DARK MODE */
+
+function toggleMode(){
+document.body.classList.toggle("light")
+}
+
+/* PARTICLES */
+
+particlesJS("particles-js",{
+
+"particles":{
+
+"number":{"value":70},
+
+"size":{"value":3},
+
+"move":{"speed":2},
+
+"line_linked":{"enable":true},
+
+}
+
+})
+
+</script>
+
+</body>
+</html>
